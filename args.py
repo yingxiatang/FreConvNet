@@ -27,7 +27,7 @@ parser.add_argument('--num_blocks', nargs='+',type=int, default=[1,1,1], help='n
 parser.add_argument('--num_stage', nargs='+',type=int, default=2, help='number of stage')
 parser.add_argument('--dims', nargs='+',type=int, default=[64,64,64], help='dmodels in each stage')
 # train args
-parser.add_argument('--lr', type=float, default=0.015)
+parser.add_argument('--lr', type=float, default=0.001)
 parser.add_argument('--lr_decay_rate', type=float, default=1.)
 parser.add_argument('--lr_decay_steps', type=int, default=100)
 parser.add_argument('--weight_decay', type=float, default=0.1)
